@@ -1,0 +1,180 @@
+{
+  "profile": {
+    "name": "Ankit Bhardwaj",
+    "title": "BCA ( Full Stack  Developer & Data Analyst )",
+    "about": "I am a passionate Computer Science student with expertise in web development and programming. I enjoy creating innovative solutions to real-world problems. With a strong foundation in algorithms and data structures, I'm constantly learning new technologies to enhance my skills.",
+    "profilePicture": "images/ankit.jpg"
+  },
+  "skills": [
+    {
+      "name": "HTML / CSS / BOOTSTRAP",
+      "percentage": 90
+    },
+    {
+      "name": "Python",
+      "percentage": 85
+    },
+    {
+      "name": "Javascript",
+      "percentage": 80
+    },
+    {
+      "name": "Django",
+      "percentage": 75
+    },
+    {
+      "name": "NumPy",
+      "percentage": 65
+    },
+    {
+      "name": "Matplotlib",
+      "percentage": 60
+    },
+    {
+      "name": "SQL",
+      "percentage": 70
+    },
+
+    {
+      "name": "Pandas",
+      "percentage": 60
+    }
+
+  ],
+  "projects": [
+    {
+      "title": "Social Media App",
+      "description": "A social media  platform with  CRUD operations.",
+      "image": "images/project1.avif",
+      "tags": ["Html", "Css", "Bootstrap", "JavaScript", "Django"],
+      "demoLink": "https://example.com",
+      "githubLink": "https://github.com/example"
+    },
+    {
+      "title": "Smart Build Hub",
+      "description": "A Django-based real world application .",
+      "image": "images/project2.avif",
+      "tags": ["Html", "Css", "Bootstrap", "JavaScript", "Django"],
+      "demoLink": "https://example.com",
+      "githubLink": "https://github.com/example"
+    },
+    {
+      "title": "Employee Managment System",
+      "description": "A EMS application that manages Employee's records with CRUD operations",
+      "image": "images/project3.avif",
+      "tags": ["Html", "Css", "Bootstrap", "JavaScript", "Django"],
+      "demoLink": "https://example.com",
+      "githubLink": "https://github.com/example"
+    }
+  ],
+  "experience": [
+    {
+      "position": "Web Development Intern",
+      "company": "Softpro India Computer Technology",
+      "duration": "February 2025 - September 2025",
+      "description": "Developed and maintained web applications using HTML, CSS, JavaScript, and Django. Collaborated with the team to implement new features and fix bugs."
+    },
+    {
+      "position": "Freelance Web Developer",
+      "company": "Self-Employed",
+      "duration": "January 2024 - Present",
+      "description": "Created responsive websites for small businesses using modern web technologies. Managed client relationships and project timelines."
+    }
+  ],
+  "education": [
+    {
+      "degree": "BCA ( Bachelor of computer application )",
+      "institution": "Ambalika Institute of Higher Education",
+      "duration": "2023 - 2026",
+      "description": "Currently pursuing my Bachelor's degree with a focus on software development and algorithms."
+    },
+    {
+      "degree": "10+2",
+      "institution": "LD Inter College",
+      "duration": "2019 - 2023",
+      "description": "Completed with distinction in Science stream with math as a major subject."
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Full Stack Web Development",
+      "issuer": "Microsoft Learn Student Ambassador",
+      "date": "June 2024",
+      "image": "images/cert1.jpg",
+      "link": "https://example.com/certificate1"
+    },
+    {
+      "title": "Power BI Workshop",
+      "issuer": "OfficeMaster",
+      "date": "March 2022",
+      "image": "images/cert2.jpg",
+      "link": "https://example.com/certificate2"
+    },
+    {
+      "title": "Python Programming",
+      "issuer": "IIIT Allahabad, Engineercore",
+      "date": "January 2022",
+      "image": "images/cert3.jpg",
+      "link": "https://example.com/certificate3"
+    },
+    {
+      "title": "AWS Cloud Practitioner",
+      "issuer": "Amazon Web Services",
+      "date": "November 2021",
+      "image": "images/cert4.jpg",
+      "link": "https://example.com/certificate4"
+    }
+  ],
+  "socialLinks": [
+    {
+      "name": "whatsapp",
+      "url": "https://wa.me/8287920575",
+      "icon": "fab fa-whatsapp"
+    },
+    {
+      "name": "call",
+      "url": "tel:+91 8287920575",
+      "icon": "fas fa-phone"
+    },
+    {
+      "name": "email",
+      "url": "mailto:ankitk221706@gmail.com",
+      "icon": "fas fa-envelope"
+    },
+    {
+      "name": "linkedin",
+      "url": "https://www.linkedin.com/in/ankit-bhardwaj-b6555720a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+      "icon": "fab fa-linkedin-in"
+    },
+    {
+      "name": "github",
+      "url": "https://github.com/IamAnkitBhardwaj",
+      "icon": "fab fa-github"
+    },
+    {
+      "name": "instagram",
+      "url": "https://www.instagram.com/the.ankit.bhardwaj?igsh=MTJpbnl0ZXprYjUyNQ==",
+      "icon": "fab fa-instagram"
+    },
+    {
+      "name": "hackerrank",
+      "url": "https://www.hackerrank.com/profile/ankitk221706",
+      "icon": "fab fa-hackerrank"
+    },
+    {
+      "name": "youtube",
+      "url": "https://youtube.com/@iam.ankitbhardwaj?si=CTY9xLtA6nSdmJTw",
+      "icon": "fab fa-youtube"
+    },
+    {
+      "name": "facebook",
+      "url": "https://www.facebook.com/share/17BQiLD7gr/",
+      "icon": "fab fa-facebook-f"
+    },
+    {
+      "name": "twitter",
+      "url": "https://x.com/upzunction?t=bJcpiq7wjFxRl97FjVtD-Q&s=09",
+      "icon": "fab fa-twitter"
+    }
+  ]
+}
